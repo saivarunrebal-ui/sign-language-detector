@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sign Language Recognition</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+</head>
+<body>
+  <h1>Sign Language Recognition</h1>
+  <p>Real-Time Hand Gesture Detection</p>
+
+  <div class="camera">
+    <video id="video" autoplay muted playsinline></video>
+    <canvas id="output"></canvas>
+  </div>
+
+  <h2 id="result">Show your hand</h2>
+  <p id="status">Ready</p>
+
+  <button onclick="startCamera()">Start Camera</button>
+  <button onclick="stopCamera()">Stop Camera</button>
+  <br><br>
+
+  <select id="signLabel">
+    <option>HELLO</option>
+    <option>THANK_YOU</option>
+    <option>YES</option>
+    <option>NO</option>
+    <option>GOOD</option>
+  </select>
+  <button id="recordBtn">Record 30 Frames</button>
+  <button id="downloadBtn">Download Dataset</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
